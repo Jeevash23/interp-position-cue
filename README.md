@@ -1,6 +1,6 @@
 # A fixed internal signal acts as a relative-position cue
 
-Code and results for the preprint *A fixed internal signal acts as a relative-position cue: name order decides whether it helps or harms indirect-object identification in GPT-2 Medium*, by Richard Jeevash (link to be added when it is posted).
+Code and results for the study *A fixed internal signal acts as a relative-position cue: name order decides whether it helps or harms indirect-object identification in GPT-2 Medium*, by Richard Jeevash. The study is Chapter 5 of the thesis [*What activation patching shows*](https://doi.org/10.5281/zenodo.24555440), which is the version to read and cite.
 
 This repository holds the code, frozen inputs, study records and saved summaries behind it; the saved outputs and
 the frozen protocols are attached to its v1.0 release (see [Release files](#release-files)). Every number,
@@ -196,7 +196,7 @@ In the working records shipped here, the names of software tools were replaced b
 
 ## Citation
 
-Please cite the preprint (the link will be added here when it is posted) and, for the code and results, this
+Please cite the thesis *What activation patching shows* (Chapter 5, [doi:10.5281/zenodo.24555440](https://doi.org/10.5281/zenodo.24555440)) and, for the code and results, this
 repository; [CITATION.cff](CITATION.cff) has the details.
 
 ```bibtex
